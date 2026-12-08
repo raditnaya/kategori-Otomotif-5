@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Estimasi Biaya | APEX Garage - Modifikasi &amp; Tuning</title>
+    <meta name="description" content="Simulasi biaya modifikasi mobil." />
+    <meta name="theme-color" content="#0a0a0c" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&amp;family=Saira+Condensed:wght@600;700;800&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="index.html" aria-label="APEX Garage beranda">APEX<b>/</b>GARAGE</a>
+        <nav class="menu" id="menu" aria-label="Navigasi utama">
+          <a href="index.html">Beranda</a><a href="galeri.html">Galeri</a><a href="paket.html">Paket</a><a href="estimasi.html" class="active" aria-current="page">Estimasi</a><a href="kontak.html">Kontak</a>
+        </nav>
+        <a class="btn sm cta" href="kontak.html">Booking Konsultasi</a>
+        <button class="burger" aria-label="Buka menu" aria-controls="menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </header>
+    <main>
+      <section class="pagehead">
+        <div class="wrap">
+          <h1>Estimasi biaya</h1>
+          <p class="lead">Simulasi kisaran biaya dan waktu. Angka final ditentukan setelah inspeksi kendaraan.</p>
+        </div>
+      </section>
+      <section class="sec">
+        <div class="wrap">
+          <p id="est-pkg" class="ok" hidden></p>
+          <br />
+          <div class="steps">
+            <form id="est" aria-label="Kalkulator estimasi">
+              <fieldset>
+                <legend>Langkah 1: Jenis kendaraan</legend>
+                <div class="opts">
+                  <label class="opt"><input type="radio" name="vehicle" value="sedan" /><span>Sedan</span></label
+                  ><label class="opt"><input type="radio" name="vehicle" value="hatch" /><span>Hatchback</span></label
+                  ><label class="opt"><input type="radio" name="vehicle" value="suv" /><span>SUV</span></label
+                  ><label class="opt"><input type="radio" name="vehicle" value="sport" /><span>Sports Car</span></label>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>Langkah 2: Kategori modifikasi (boleh lebih dari satu)</legend>
+                <div class="opts">
+                  <label class="opt"><input type="checkbox" name="cat" value="mesin" /><span>Mesin</span></label
+                  ><label class="opt"><input type="checkbox" name="cat" value="velg" /><span>Velg &amp; Kaki-kaki</span></label
+                  ><label class="opt"><input type="checkbox" name="cat" value="body" /><span>Bodykit</span></label
+                  ><label class="opt"><input type="checkbox" name="cat" value="interior" /><span>Interior</span></label
+                  ><label class="opt"><input type="checkbox" name="cat" value="wrap" /><span>Wrap</span></label>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>Langkah 3: Level modifikasi</legend>
+                <div class="opts">
+                  <label class="opt"><input type="radio" name="level" value="s1" /><span>Stage 1</span></label
+                  ><label class="opt"><input type="radio" name="level" value="s2" /><span>Stage 2</span></label
+                  ><label class="opt"><input type="radio" name="level" value="full" /><span>Full Custom Build</span></label>
+                </div>
+              </fieldset>
+            </form>
+            <aside class="result" aria-live="polite">
+              <h3>Estimasi Anda</h3>
+              <div class="price" id="est-price">Pilih semua langkah</div>
+              <small>Kisaran biaya (Min - Max)</small>
+              <ul id="est-sel"></ul>
+              <p>Waktu pengerjaan: <b id="est-time">-</b></p>
+              <br /><button class="btn" id="est-send" type="button" disabled>Kirim Estimasi ke Tim Sales</button>
+              <p id="est-msg" class="ok" hidden></p>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="foot">
+      <div class="wrap">
+        <div class="grid g4">
+          <div>
+            <a class="logo" href="index.html">APEX<b>/</b>GARAGE</a>
+            <p class="lead">Bengkel modifikasi dan tuning untuk mobil yang dibangun sesuai karakter pemiliknya.</p>
+          </div>
+          <div>
+            <h4>Navigasi</h4>
+            <ul>
+              <li><a href="index.html">Beranda</a></li>
+              <li><a href="galeri.html">Galeri</a></li>
+              <li><a href="paket.html">Paket</a></li>
+              <li><a href="estimasi.html">Estimasi</a></li>
+              <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Jam operasional</h4>
+            <ul>
+              <li>Senin - Jumat: 09.00 - 18.00</li>
+              <li>Sabtu: 09.00 - 16.00</li>
+              <li>Minggu: tutup (khusus janji)</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Media sosial</h4>
+            <ul>
+              <li><a href="#">Instagram @apexgarage.id</a></li>
+              <li><a href="#">YouTube APEX Garage</a></li>
+              <li><a href="#">TikTok @apexgarage</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="copy">&copy; 2026 APEX Garage. Semua hak dilindungi.</p>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kontak & Booking | APEX Garage - Modifikasi &amp; Tuning</title>
+    <meta name="description" content="Booking konsultasi modifikasi." />
+    <meta name="theme-color" content="#0a0a0c" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&amp;family=Saira+Condensed:wght@600;700;800&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="index.html" aria-label="APEX Garage beranda">APEX<b>/</b>GARAGE</a>
+        <nav class="menu" id="menu" aria-label="Navigasi utama">
+          <a href="index.html">Beranda</a><a href="galeri.html">Galeri</a><a href="paket.html">Paket</a><a href="estimasi.html">Estimasi</a><a href="kontak.html" class="active" aria-current="page">Kontak</a>
+        </nav>
+        <a class="btn sm cta" href="kontak.html">Booking Konsultasi</a>
+        <button class="burger" aria-label="Buka menu" aria-controls="menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </header>
+    <main>
+      <section class="pagehead">
+        <div class="wrap">
+          <h1>Booking konsultasi</h1>
+          <p class="lead">Ceritakan visi build Anda. Kami balas dalam 1x24 jam kerja.</p>
+        </div>
+      </section>
+      <section class="sec">
+        <div class="wrap">
+          <div class="split">
+            <form id="consult" novalidate>
+              <h2>Form konsultasi</h2>
+              <div class="f2">
+                <div class="field">
+                  <label for="nama">Nama lengkap</label><input type="text" id="nama" name="nama" />
+                  <div class="err" data-err="nama"></div>
+                </div>
+                <div class="field">
+                  <label for="email">Email</label><input type="email" id="email" name="email" />
+                  <div class="err" data-err="email"></div>
+                </div>
+                <div class="field">
+                  <label for="wa">WhatsApp</label><input type="tel" id="wa" name="wa" />
+                  <div class="err" data-err="wa"></div>
+                </div>
+              </div>
+              <div class="f2">
+                <div class="field">
+                  <label for="merek">Merek mobil</label><input type="text" id="merek" name="merek" />
+                  <div class="err" data-err="merek"></div>
+                </div>
+                <div class="field">
+                  <label for="model">Model</label><input type="text" id="model" name="model" />
+                  <div class="err" data-err="model"></div>
+                </div>
+                <div class="field">
+                  <label for="tahun">Tahun</label><input type="number" id="tahun" name="tahun" min="1980" />
+                  <div class="err" data-err="tahun"></div>
+                </div>
+              </div>
+              <div class="field">
+                <label for="budget">Anggaran proyek</label
+                ><select id="budget" name="budget">
+                  <option value="">Pilih rentang</option>
+                  <option>Di bawah Rp 50 juta</option>
+                  <option>Rp 50 - 150 juta</option>
+                  <option>Rp 150 - 500 juta</option>
+                  <option>Di atas Rp 500 juta</option>
+                </select>
+                <div class="err" data-err="budget"></div>
+              </div>
+              <div class="field">
+                <label for="visi">Visi modifikasi</label><textarea id="visi" name="visi"></textarea>
+                <div class="err" data-err="visi"></div>
+              </div>
+              <div class="field">
+                <label for="tgl">Tanggal fitting / konsultasi</label><input type="date" id="tgl" name="tgl" />
+                <div class="err" data-err="tgl"></div>
+              </div>
+              <button class="btn" type="submit">Kirim permintaan</button>
+              <p class="ok" id="cf-msg" hidden></p>
+            </form>
+            <div class="map">
+              <h2>Lokasi bengkel</h2>
+              <p class="lead">Jl. Kaliurang Km 9, Sleman, Yogyakarta</p>
+              <iframe title="Peta lokasi APEX Garage" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=110.35%2C-7.78%2C110.45%2C-7.70&amp;layer=mapnik"></iframe>
+              <h3>Jam buka pitlane</h3>
+              <ul class="hours">
+                <li><span>Senin - Jumat</span><b>09.00 - 18.00</b></li>
+                <li><span>Sabtu</span><b>09.00 - 16.00</b></li>
+                <li><span>Minggu</span><b>Dengan janji</b></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="sec alt">
+        <div class="wrap">
+          <div class="head"><h2>Pertanyaan umum</h2></div>
+          <div class="acc">
+            <button aria-expanded="false">Apakah modifikasi membatalkan garansi pabrikan?</button>
+            <div>Tergantung jenis modifikasi dan kebijakan dealer. Kami memberi dokumen pengerjaan, dan bisa merekomendasikan opsi yang bisa dikembalikan ke kondisi standar.</div>
+          </div>
+          <div class="acc">
+            <button aria-expanded="false">Apakah hasil modifikasi legal di jalan raya?</button>
+            <div>Kami menyarankan pilihan yang mengikuti ketentuan uji emisi, kebisingan, dan perubahan bentuk (uji tipe). Komponen khusus lintasan akan kami tandai terpisah.</div>
+          </div>
+          <div class="acc">
+            <button aria-expanded="false">Apa metode pembayarannya?</button>
+            <div>Transfer bank, kartu debit/kredit, dan QRIS. Proyek besar dibayar bertahap: DP 30%, progres 40%, pelunasan saat serah terima.</div>
+          </div>
+          <div class="acc">
+            <button aria-expanded="false">Bagaimana bila biaya melebihi estimasi?</button>
+            <div>Setiap perubahan lingkup kami konfirmasi tertulis sebelum dikerjakan.</div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="foot">
+      <div class="wrap">
+        <div class="grid g4">
+          <div>
+            <a class="logo" href="index.html">APEX<b>/</b>GARAGE</a>
+            <p class="lead">Bengkel modifikasi dan tuning untuk mobil yang dibangun sesuai karakter pemiliknya.</p>
+          </div>
+          <div>
+            <h4>Navigasi</h4>
+            <ul>
+              <li><a href="index.html">Beranda</a></li>
+              <li><a href="galeri.html">Galeri</a></li>
+              <li><a href="paket.html">Paket</a></li>
+              <li><a href="estimasi.html">Estimasi</a></li>
+              <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Jam operasional</h4>
+            <ul>
+              <li>Senin - Jumat: 09.00 - 18.00</li>
+              <li>Sabtu: 09.00 - 16.00</li>
+              <li>Minggu: tutup (khusus janji)</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Media sosial</h4>
+            <ul>
+              <li><a href="#">Instagram @apexgarage.id</a></li>
+              <li><a href="#">YouTube APEX Garage</a></li>
+              <li><a href="#">TikTok @apexgarage</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="copy">&copy; 2026 APEX Garage. Semua hak dilindungi.</p>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>
